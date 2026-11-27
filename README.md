@@ -391,9 +391,6 @@ The repository contains no `vercel.json`, so routing follows Vercel's static-fil
 | Dashboard aggregation | ✅ Implemented | `script.js` reads three tables |
 | Events search/filter/bookmarks | ⚠️ Local data only | `events.js` static array + `localStorage` |
 | Resource hub | ⚠️ Local data only | `resources.js` static array + `localStorage` |
-| Events page reading Supabase | ❌ Not implemented | Dashboard uses `events`; events page does not |
-| Cross-device bookmarks/resources | ❌ Not implemented | No Supabase table or query for them |
-| Notifications/reminders | ❌ Not implemented | No notification code |
 
 ---
 
